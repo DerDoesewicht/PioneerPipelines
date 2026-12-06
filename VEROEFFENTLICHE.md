@@ -1,10 +1,7 @@
-# Publishing instructions
+# Veröffentlichung 1.5.0
 
-1. Upload the contents of this GitHub folder to the repository root.
-2. Use README.md for the repository overview and MODPAGE.md for the mod portal description.
-3. Configure GitHub Pages to publish the docs folder on the main branch.
-4. Use LISTING.md for listing metadata and CHANGELOG.md for version 1.1.0 release notes.
-5. Upload the compiled Alpakit mod ZIP to the mod portal. This documentation folder is not an installable mod.
-6. Update the download link once the actual release URL is available.
+Die GitHub-Seite enthält Beschreibung, Changelog, Bilder und Credits. Englischer Modseitentext: MODPAGE.md. Deutscher Modseitentext: MODPAGE-DE.md. Metadaten: LISTING.md.
 
-Choose a source license before publishing source code; do not upload third-party game or SDK files.
+Das kompilierte Alpakit-ZIP wird im Modportal veröffentlicht und über den Mod Manager verteilt. Dieses Dokumentationsrepository ist kein installierbarer Mod-Download. Quellen-Baupaket lokal importieren, Editor bauen, 148 Assets erzeugen und unabhängig prüfen, dann Alpakit ausführen. Abschließend die korrigierten Menübilder im Spiel kontrollieren.
+
+Version 1.5.0; interne Quellrevision R9. R8-Spielverhalten von Dösi getestet; Release-Vorbereitung am 06.12.2026 freigegeben. Credits und Lizenz von Fluid Extras in Beschreibung und Modpaket erhalten.

@@ -1,0 +1,72 @@
+[
+  {
+    "model": "PipeJunc-DT",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-DT/Icon_PipeJunc-DT_512",
+    "sourceSha256": "61ad2072d7128babf857903599def9e41dd95ef009bcbff6ff302644718d0da6"
+  },
+  {
+    "model": "PipeJunc-BentCross",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-BentCross/Icon_PipeJunc-BentCross_512",
+    "sourceSha256": "18f1430ab91d5469a8703a8a4935bdfab2afa145ea393e154c865188ee0cd9c0"
+  },
+  {
+    "model": "PipeJunc-BentT",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-BentT/Icon_PipeJunc-BentT_512",
+    "sourceSha256": "323e9374600b5a8ad8a7206d63c794cfee227e279410241238fc7d2210236aea"
+  },
+  {
+    "model": "PipeJunc-Fork",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-Fork/Icon_PipeJunc-Fork_512",
+    "sourceSha256": "9aecb05d5f47413ec0edf69f0bedfa5d6373935567af5b4a597e1811fec2d1b2"
+  },
+  {
+    "model": "PipeJunc-Tri",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-Tri/Icon_PipeJunc-Tri_512",
+    "sourceSha256": "73214c488a8c56318666cac2423778e35352d55a324f90d6b7fde325dbf39431"
+  },
+  {
+    "model": "PipeBend-45",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeBend-45/Icon_PipeBend-45_512",
+    "sourceSha256": "76bb905ffec2a0dc5708a7046b863a1d7b7723d027f2d86577004200ba733579"
+  },
+  {
+    "model": "PipeBend-60",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeBend-60/Icon_PipeBend-60_512",
+    "sourceSha256": "6ff4b7910ebb411ede8e1868a1d5f3456b5201b93a5d5be22c5960b07118254c"
+  },
+  {
+    "model": "PipeBend-90",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeBend-90/Icon_PipeBend-90_512",
+    "sourceSha256": "e9b88ecbe2ce0867206a5569a661b0234736ab36d921761b3502877fcbc6f149"
+  },
+  {
+    "model": "PipeBend-180",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeBend-180/Icon_PipeBend-180_512",
+    "sourceSha256": "8ddf195e2de07a9b4fd6adb23e7bcdede2e7715991b058e1afc7b89f1b7656de"
+  },
+  {
+    "model": "PipeJunc-L",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeJunc-L/Icon_PipeJunc-L_512",
+    "sourceSha256": "d1ae3b0134b2bdedcec3ffdf29a1fe8dc2122905ae151e7193f84a5c65a1ccce"
+  },
+  {
+    "model": "PipeCap-Cross",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeCap-Cross/Icon_PipeCap-Cross_512",
+    "sourceSha256": "bc6626779bdd4f7ec0f05df98cf1c5c88421bb25cba756e91d8a3834f2f78c98"
+  },
+  {
+    "model": "PipeCap-Tri",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeCap-Tri/Icon_PipeCap-Tri_512",
+    "sourceSha256": "55d7d8f4316d0c3ebfd59c0be0b8c6c53b941a1eec03a30db53ad4281b897ba5"
+  },
+  {
+    "model": "PipeStar-Cross",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeStar-Cross/Icon_PipeStar-Cross_512",
+    "sourceSha256": "20ba16b90fdf0a5550eab56ea6d954b48f1a60d8d401141921d5ff696ee3a500"
+  },
+  {
+    "model": "PipeStar-Tri",
+    "originalIconPackage": "/AB_FluidExtras/Junctions/PipeStar-Tri/Icon_PipeStar-Tri_512",
+    "sourceSha256": "888d4cf66c094c8178a18a4022318dbf5788f49859c7320f801534a36c407bae"
+  }
+]

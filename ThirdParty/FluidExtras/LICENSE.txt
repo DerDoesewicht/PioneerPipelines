@@ -1,0 +1,11 @@
+Original author: David H. Gillen / AngryBeaver
+Project: Satisfactory-AB_FluidExtras (Fluid Extras)
+Source: https://github.com/DavidHGillen/Satisfactory-AB_FluidExtras
+Commit: 148d06c38a2eecf2edf3626025092e6a6777e421
+License text, reproduced from the upstream README:
+
+All work is free to use or redistribute for the purpose of Satisfactory modification, given proper attribution to me and identical restrictions on derivative content.
+
+If I've abandoned this and you would like ownership, let me know. If I'm dead, go nuts.
+
+The same purpose restriction and attribution requirements apply to the migrated assets and derivatives distributed in Pioneer Pipelines. This is not a general-purpose MIT/Apache asset license. Game assets referenced by these files remain subject to their own terms.

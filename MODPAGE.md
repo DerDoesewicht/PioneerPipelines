@@ -2,9 +2,26 @@
 
 ![Pioneer Pipelines](https://raw.githubusercontent.com/DerDoesewicht/PioneerPipelines/main/docs/assets/pioneer-pipelines.png)
 
-**More flow. Familiar building. — Version 1.2.1**
+[Deutsch](https://github.com/DerDoesewicht/PioneerPipelines/blob/main/README-DE.md) · [Website](https://derdoesewicht.github.io/PioneerPipelines/)
+
+**More flow. Familiar building. — Version 1.5.0**
 
 Pioneer Pipelines expands Satisfactory with pipelines up to **1,200 m³/min**, matching pumps, adjustable valves, junctions, fluid buffers, enhanced extractors and automatic relief valves with visible discharge effects.
+
+## New in 1.5.0
+
+- A dedicated **Pioneer Pipelines** build tab groups pipes, junctions and bends, pumps and valves, meters and relief, buffers and extractors.
+- **14 additional fittings** with detailed original Fluid Extras models, matching model icons and German/English names.
+- Spatial junction, bent cross, angled T, Y-junction, three-way junction, 45°/60°/90°/180° bends, corner junction, five-way cross, four-way junction and five-/six-way star junctions.
+- Fitting recipes use **copper sheets**. Fittings support up to **1,200 m³/min**, with no power use or added head lift.
+- Native Customizer paint and automatic fluid colouring. Use `pp.autofluidcolor 0` to show manual paint and `pp.autofluidcolor 1` to enable fluid colouring again.
+- Suitable fittings with a straight, opposite through-pair can be inserted into an existing pipe. Bends and other unsuitable shapes connect at free pipe ends. Placement also supports compatible mechanical pipe-support anchors.
+
+The additional fittings use models, materials, textures, port layouts and matching icons from **Fluid Extras by David H. Gillen / AngryBeaver**. Fluid Extras does not need to be installed separately. [Source and license](https://github.com/DavidHGillen/Satisfactory-AB_FluidExtras/tree/148d06c38a2eecf2edf3626025092e6a6777e421#license).
+
+### Updating from fitting test packages
+
+Existing R8 fittings retain their identities and port positions. R1–R7 testers must rebuild their additional fittings and directly connected short pipes after the switch to original models. The old “Double T”, “Vertical T”, “Capped Cross” and “Capped Three-Way” labels are now **Spatial Junction**, **Angled T**, **Five-Way Cross** and **Four-Way Junction**.
 
 ## Buildings
 
@@ -17,6 +34,8 @@ Pioneer Pipelines expands Satisfactory with pipelines up to **1,200 m³/min**, m
 | Pump Mk.2 | 1,200 m³/min · 50 m recommended head lift |
 | Adjustable Valve | 0–1,200 m³/min; zero closes the valve |
 | T-Junction and Cross Junction | 1,200 m³/min connections |
+| 14 additional junctions and bends | Up to 1,200 m³/min; copper-sheet recipes |
+| Separate Flow Meter | Placeable network flow display |
 | Small Fluid Buffer | Vanilla small-buffer capacity; two connections |
 | Industrial Fluid Buffer | Vanilla industrial-buffer capacity; four inputs and four outputs |
 | XL Fluid Buffer | 10,000 m³ storage; four inputs and four outputs |
@@ -67,19 +86,21 @@ The main pipeline and water-extractor unlocks are in **HUB Tier 6**. The Advance
 
 Install the published mod through **Satisfactory Mod Manager**. All clients and the dedicated server must use the same mod version.
 
-Linux dedicated-server operation has been tested during development. Compatibility with every mod combination is not guaranteed. Source archives are development files and must be built and packaged with Alpakit before they can be installed as a mod.
-
-## Version 1.2.1
-
-- Fixed the crash when dismantling a relief valve before its connected glass tank.
-- Disconnects both connection ends before unregistering the valve and preserves the endpoint during network cleanup.
-- Prevents duplicate unregister calls and late reconnection attempts during dismantling.
-- Valve-first, tank-first and mass-dismantle tests completed without a crash in the tested setup.
-- Retains the corrected oil extraction rates from 1.2.0.
+Earlier versions were tested on Linux dedicated servers during development; this is not a new multiplayer validation of the additional fittings. Compatibility with every mod combination is not guaranteed. Source archives are development files and must be built and packaged with Alpakit before they can be installed as a mod.
 
 ## Renderer requirement
 
-**Use DirectX 12 with this version.** Known Windows SM5 / DirectX 11 material compilation failures can cause incorrect glass, water and relief-effect rendering. Version 1.2.1 does not fix those shader failures.
+**Use DirectX 12 with this version.** Known Windows SM5 / DirectX 11 material compilation failures can cause incorrect glass, water and relief-effect rendering. The new fitting update does not claim to fix those shader failures.
+
+## Additional fitting models
+
+![Spatial junction with original model and Customizer paint](https://raw.githubusercontent.com/DerDoesewicht/PioneerPipelines/main/docs/assets/fitting-spatial.png)
+
+![Angled T with original model](https://raw.githubusercontent.com/DerDoesewicht/PioneerPipelines/main/docs/assets/fitting-angled-t.png)
+
+![Four-way junction with original model](https://raw.githubusercontent.com/DerDoesewicht/PioneerPipelines/main/docs/assets/fitting-four-way.png)
+
+Screenshots from the R8 gameplay test; the final menu names and icons are corrected in 1.5.0.
 
 ## In-game screenshots
 
@@ -154,3 +175,6 @@ Please include the mod version, game version, single-player or server setup, aff
 Created by **Doesewicht**. This is an unofficial Satisfactory mod, not endorsed by Coffee Stain Studios. Satisfactory and its game assets belong to their respective owners.
 
 The logo and illustrations were created with AI assistance. Gameplay images are screenshots. Illustrations do not promise additional in-game 3D models.
+
+
+The 14 additional fitting models and their matching icons are original **Fluid Extras** work by **David H. Gillen / AngryBeaver**, not AI-generated Pioneer models. Incorporated assets and derivatives may only be used or redistributed for Satisfactory modification, with attribution and identical restrictions. See [third-party notices](https://github.com/DerDoesewicht/PioneerPipelines/blob/main/ThirdParty/FluidExtras/NOTICE.md) and [license](https://github.com/DerDoesewicht/PioneerPipelines/blob/main/ThirdParty/FluidExtras/LICENSE.txt). Pioneer adapts flow limits, recipes, menu integration, placement and fluid colouring; no endorsement by the original author is claimed.

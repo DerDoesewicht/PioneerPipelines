@@ -1,10 +1,7 @@
-# Uploading the documentation and screenshots
+# Publishing 1.5.0
 
-1. Extract this package. Upload the contents of the GitHub folder to the root of DerDoesewicht/PioneerPipelines on the main branch. Preserve the docs/assets directory structure.
-2. Commit the updated README.md, CHANGELOG.md, MODPAGE.md, LISTING.md and docs folder. GitHub Pages can publish from main /docs.
-3. Once the images are available on GitHub, open the mod portal page and select Edit.
-4. Replace the full description with the contents of MODPAGE.md. Its absolute image URLs point to the repository above, so the images can render outside GitHub.
-5. Check that the GitHub-hosted images appear in the preview, then save the page. No separate image upload to the mod portal is needed.
-6. The two pressurizer images document the unchanged vanilla building and its known display limitation; they are not new Pioneer buildings.
+GitHub contains the DE/EN documentation, website and screenshots. Use MODPAGE.md for English or MODPAGE-DE.md for German in the mod portal; both use absolute GitHub image URLs.
 
-This package updates documentation and screenshots only. No mod rebuild is required. It does not publish anything automatically.
+Build the release sources and generate all 148 fitting assets, then package PioneerPipelines with Alpakit. Upload the compiled mod ZIP to the mod portal, not this documentation repository. Keep Version=1 and VersionName=SemVersion=1.5.0; IsBetaVersion=false. Include only targets that were actually built. Preserve the bundled Fluid Extras notices in the shipped package.
+
+Dösi confirmed the remaining R8 behavior in testing and approved release preparation on 2026-12-06. The final name/icon changes need an in-game check after the release build. This documentation update does not itself publish the Alpakit binary to the Mod Manager.
